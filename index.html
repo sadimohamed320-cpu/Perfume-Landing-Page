@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carmin by Maison Hald</title>
+<meta name="description" content="Carmin, an eau de parfum of blood orange, saffron and cedar.">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=melodrama@500&f[]=switzer@400,500&display=swap">
+<link rel="preload" as="image" href="img/scene.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a href="#top">Maison Hald</a>
+  <nav><a href="#notes">Notes</a><a href="#story">Story</a><a href="#shop">Shop</a><button type="button" id="openBag">Bag (<span id="bagCount">0</span>)</button></nav>
+</header>
+
+<main>
+  <!-- One pinned scene: the bottle stays, the words travel behind it -->
+  <section class="track" id="top" aria-label="Carmin and its three notes">
+    <span id="notes"></span>
+    <div class="pin">
+      <div class="tint"></div>
+      <div class="scene">
+        <img class="photo" src="img/scene.jpg" alt="Red glass perfume bottle on a stone, surrounded by red silk">
+      </div>
+      <div class="words">
+        <h1 class="word"><span>C</span><span>a</span><span>r</span><span>m</span><span>i</span><span>n</span></h1>
+        <p class="word">Orange</p>
+        <p class="word">Saffron</p>
+        <p class="word">Cedar</p>
+      </div>
+      <div class="scene"><img class="bottle" src="img/bottle.png" alt=""></div>
+      <div class="shade"></div>
+      <div class="copy" data-i="0"><p>Blood orange, saffron<br>and warm cedar.</p><a class="btn" href="#shop">Shop Carmin</a></div>
+      <div class="copy" data-i="1"><p>The first ten minutes</p><p>Peel, pith and juice. Sharp enough to wake a room.</p></div>
+      <div class="copy" data-i="2"><p>The next three hours</p><p>Dry, golden, slightly leathery. This is where it warms up.</p></div>
+      <div class="copy" data-i="3"><p>Until morning</p><p>Pencil shavings and clean smoke, left on the collar.</p></div>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <p class="reveal">Carmin is named after the red that never washes out. We press blood oranges in winter, warm them with saffron, and leave the rest to cedar and time.</p>
+  </section>
+
+  <section class="wide" aria-label="The bottle">
+    <div class="frame"><img src="img/scene.jpg" alt="Red silk folded around rough red stone"><h2>Heavy in the hand</h2></div>
+  </section>
+
+  <section class="shop" id="shop">
+    <div class="plinth"><img src="img/bottle.png" alt="Carmin eau de parfum bottle" id="shopBottle"></div>
+    <form class="buy" id="buy">
+      <h2>Carmin</h2>
+      <p>Eau de parfum. Lasts from breakfast to the walk home.</p>
+      <fieldset><legend>Size</legend>
+        <label><input type="radio" name="size" value="30" data-price="72" data-scale=".74"><span>30 ml</span></label>
+        <label><input type="radio" name="size" value="50" data-price="98" data-scale=".87"><span>50 ml</span></label>
+        <label><input type="radio" name="size" value="100" data-price="140" data-scale="1" checked><span>100 ml</span></label>
+      </fieldset>
+      <button class="btn" type="submit">Add to bag, €<span id="price">140</span></button>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="big" aria-hidden="true">Carmin</p>
+  <img src="img/bottle.png" alt="">
+  <div><span>Maison Hald</span><span>A concept website by <a href="https://www.instagram.com/obiii._.sm?evlk=MThzZDNmZ2RjeWh4MA==">@obiii._.sm</a></span></div>
+</footer>
+
+<dialog class="bag" id="bag" aria-label="Your bag">
+  <header><h2>Your bag</h2><button type="button" id="closeBag">Close</button></header>
+  <ul id="items"></ul>
+  <p class="empty" id="empty">Nothing here yet. Pick a size to get started.</p>
+  <footer><span>Total</span><span>€<span id="total">0</span></span></footer>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
